@@ -9,6 +9,87 @@
  */
 {
   "sections": {
+    "1796130020625e4d81": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_d03705e_PmkDK4": {
+          "type": "ai_gen_block_d03705e",
+          "settings": {
+            "desktop_video": "shopify://files/videos/RootSyntax_Cinematic_Hero_4K_Export (1).mp4",
+            "mobile_video": "shopify://files/videos/RootSyntax_Cinematic_Hero_Mobile_1080x1920.mp4",
+            "desktop_width_percent": 100,
+            "height_desktop": 800,
+            "height_mobile": 700,
+            "desktop_padding": 80,
+            "mobile_padding": 24,
+            "alignment": "left",
+            "overlay_strength": 20,
+            "eyebrow": "ROOTSYNTAX TECHNOLOGIES",
+            "heading": "Commerce experiences built to grow.",
+            "description": "Shopify Plus development, standout design, and smarter technology for ambitious brands.",
+            "heading_size": 72,
+            "mobile_heading_size": 40,
+            "description_size": 18,
+            "text_color": "#FFFFFF",
+            "primary_label": "Explore Our Services",
+            "primary_link": "",
+            "secondary_label": "Let’s Talk",
+            "secondary_link": "",
+            "primary_bg": "#F97316",
+            "primary_text": "#FFFFFF",
+            "button_radius": 30,
+            "scroll_speed": 30,
+            "logo_size": 48,
+            "logo_spacing": 56,
+            "pause_hover": true,
+            "logo_1": "shopify://shop_images/float-rootsyntax.png",
+            "logo_alt_1": "",
+            "logo_link_1": "",
+            "logo_2": "shopify://shop_images/trademark-rootsyntax.png",
+            "logo_alt_2": "",
+            "logo_link_2": "",
+            "logo_3": "shopify://shop_images/hummingbird-teaco-rootsyntax.png",
+            "logo_alt_3": "",
+            "logo_link_3": "",
+            "logo_4": "shopify://shop_images/ecodrop-rootsyntax_ba396f56-1cd5-4919-8b40-cadde4cd2258.png",
+            "logo_alt_4": "",
+            "logo_link_4": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_d03705e_PmkDK4"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "full-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "background_media": "none",
+        "background_color": "",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_color": "",
+        "border_radius": 0,
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
     "178610913371430790": {
       "type": "_blocks",
       "blocks": {
@@ -1619,84 +1700,10 @@
         "primary_shadow": false,
         "primary_hover_shadow": true
       }
-    },
-    "1796130020625e4d81": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_d03705e_PmkDK4": {
-          "type": "ai_gen_block_d03705e",
-          "settings": {
-            "desktop_width_percent": 100,
-            "height_desktop": 800,
-            "height_mobile": 700,
-            "desktop_padding": 80,
-            "mobile_padding": 24,
-            "alignment": "left",
-            "overlay_strength": 60,
-            "eyebrow": "ROOTSYNTAX TECHNOLOGIES",
-            "heading": "Commerce experiences built to grow.",
-            "description": "Shopify Plus development, standout design, and smarter technology for ambitious brands.",
-            "heading_size": 72,
-            "mobile_heading_size": 40,
-            "description_size": 18,
-            "text_color": "#FFFFFF",
-            "primary_label": "Explore Our Services",
-            "primary_link": "",
-            "secondary_label": "Let’s Talk",
-            "secondary_link": "",
-            "primary_bg": "#F97316",
-            "primary_text": "#FFFFFF",
-            "button_radius": 30,
-            "scroll_speed": 30,
-            "logo_size": 48,
-            "logo_spacing": 56,
-            "pause_hover": true,
-            "logo_alt_1": "",
-            "logo_link_1": "",
-            "logo_alt_2": "",
-            "logo_link_2": "",
-            "logo_alt_3": "",
-            "logo_link_3": "",
-            "logo_alt_4": "",
-            "logo_link_4": ""
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_d03705e_PmkDK4"
-      ],
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 12,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "background_media": "none",
-        "background_color": "",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_color": "",
-        "border_radius": 0,
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
     }
   },
   "order": [
+    "1796130020625e4d81",
     "178610913371430790",
     "custom-marquee",
     "custom-richtext",
@@ -1709,7 +1716,6 @@
     "custom-consultation",
     "featured_blog_posts_H46WhP",
     "custom-insights",
-    "custom-success-cta",
-    "1796130020625e4d81"
+    "custom-success-cta"
   ]
 }

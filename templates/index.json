@@ -30,7 +30,7 @@
             "heading_size": 72,
             "mobile_heading_size": 40,
             "description_size": 18,
-            "text_color": "#FFFFFF",
+            "text_color": "#ffffff",
             "primary_label": "Explore Our Services",
             "primary_link": "shopify://pages/book-a-call-contact-us",
             "secondary_label": "Let’s Talk",
@@ -125,6 +125,7 @@
         "image_KnNmh9": {
           "type": "image",
           "name": "t:names.image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/image_41.png",
             "mobile_image": "shopify://shop_images/Shopify_growth_story_mobile_showcase_1.png",

@@ -38,7 +38,7 @@
   .case-study-{{ ai_gen_id }}__chart { display:block; width:100%; height:auto; overflow:visible; }
   .case-study-{{ ai_gen_id }}__chart text { font:11px Arial,sans-serif; fill:{{ block.settings.cream }}; }
   .case-study-{{ ai_gen_id }}__gridline { stroke:rgba(255,255,255,.2); stroke-width:1; }
-  .case-study-{{ ai_gen_id }}__outcomes { background:{{ block.settings.cream }}; color:{{ block.settings.green }}; padding:clamp(42px,6vw,78px) clamp(20px,6vw,90px); }
+  .case-study-{{ ai_gen_id }}__outcomes { background:{{ block.settings.cream }}; color:#000; padding:clamp(42px,6vw,78px) clamp(20px,6vw,90px); }
   .case-study-{{ ai_gen_id }}__outcome-inner { max-width:1440px; margin:auto; display:grid; grid-template-columns:minmax(200px,.85fr) minmax(0,1.8fr); gap:40px; align-items:center; }
   .case-study-{{ ai_gen_id }}__outcome-intro h3 { font-size:clamp(32px,4vw,48px); margin:0 0 14px; }
   .case-study-{{ ai_gen_id }}__outcome-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); }
@@ -46,6 +46,9 @@
   .case-study-{{ ai_gen_id }}__outcome-item:first-child { border:0; }
   .case-study-{{ ai_gen_id }}__outcome-icon { font-size:23px; display:block; margin-bottom:13px; }
   .case-study-{{ ai_gen_id }}__outcome-item p { margin:0; font-size:13px; line-height:1.5; }
+  .case-study-{{ ai_gen_id }}__outcomes h3,
+  .case-study-{{ ai_gen_id }}__outcomes p,
+  .case-study-{{ ai_gen_id }}__outcomes span { color:#000 !important; }
   .case-study-{{ ai_gen_id }}__closing { display:grid; grid-template-columns:1fr 1fr; min-height:430px; }
   .case-study-{{ ai_gen_id }}__photo { min-height:360px; position:relative; background:#d6c6a7; }
   .case-study-{{ ai_gen_id }}__photo img,.case-study-{{ ai_gen_id }}__photo svg { width:100%; height:100%; position:absolute; inset:0; object-fit:cover; }

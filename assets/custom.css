@@ -31,3 +31,7 @@ strong{
 		font-size: 12px;
 	}
 }
+
+html {
+  scrollbar-color: #19204a #eef0f5;
+}
